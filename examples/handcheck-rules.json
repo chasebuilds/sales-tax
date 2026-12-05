@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "synthetic": true,
+    "notice": "SYNTHETIC DATA: fictional State X, Y and Z. Not real tax rates or rules."
+  },
+  "jurisdictions": [
+    {
+      "id": "X",
+      "name": "State X",
+      "level": "state",
+      "state": "SX",
+      "rates": [
+        {
+          "from": "2020-01-01",
+          "rate": "5.00"
+        }
+      ]
+    },
+    {
+      "id": "Y",
+      "name": "State Y",
+      "level": "state",
+      "state": "SY",
+      "rates": [
+        {
+          "from": "2020-01-01",
+          "rate": "4.00"
+        }
+      ]
+    },
+    {
+      "id": "Y1",
+      "name": "County Y1",
+      "level": "county",
+      "state": "SY",
+      "rates": [
+        {
+          "from": "2020-01-01",
+          "rate": "1.25"
+        }
+      ]
+    },
+    {
+      "id": "Y1c",
+      "name": "City Y1c",
+      "level": "city",
+      "state": "SY",
+      "rates": [
+        {
+          "from": "2020-01-01",
+          "rate": "1.00"
+        }
+      ]
+    },
+    {
+      "id": "Y1t",
+      "name": "Y1 Transit",
+      "level": "special",
+      "state": "SY",
+      "rates": [
+        {
+          "from": "2020-01-01",
+          "rate": "0.375"
+        }
+      ]
+    },
+    {
+      "id": "Z",
+      "name": "State Z",
+      "level": "state",
+      "state": "SZ",
+      "rates": [
+        {
+          "from": "2020-01-01",
+          "rate": "6.00"
+        },
+        {
+          "from": "2025-07-01",
+          "rate": "6.50"
+        }
+      ]
+    },
+    {
+      "id": "Z1",
+      "name": "County Z1",
+      "level": "county",
+      "state": "SZ",
+      "rates": [
+        {
+          "from": "2020-01-01",
+          "rate": "1.00"
+        }
+      ]
+    },
+    {
+      "id": "Z1s",
+      "name": "Z1 Stadium District",
+      "level": "special",
+      "state": "SZ",
+      "rates": [
+        {
+          "from": "2020-01-01",
+          "rate": "0.50"
+        }
+      ],
+      "ends": "2026-01-01"
+    }
+  ],
+  "zip_ranges": [
+    {
+      "low": "00100-0000",
+      "high": "00100-9999",
+      "jurisdictions": [
+        "X"
+      ]
+    },
+    {
+      "low": "00200-0000",
+      "high": "00200-4999",
+      "jurisdictions": [
+        "Y",
+        "Y1",
+        "Y1c",
+        "Y1t"
+      ]
+    },
+    {
+      "low": "00200-5000",
+      "high": "00200-9999",
+      "jurisdictions": [
+        "Y",
+        "Y1"
+      ]
+    },
+    {
+      "low": "00300-0000",
+      "high": "00300-4999",
+      "jurisdictions": [
+        "Z",
+        "Z1"
+      ]
+    },
+    {
+      "low": "00300-5000",
+      "high": "00300-9999",
+      "jurisdictions": [
+        "Z",
+        "Z1",
+        "Z1s"
+      ]
+    }
+  ],
+  "states": {
+    "SX": {
+      "name": "State X",
+      "sourcing": "destination",
+      "rounding": "invoice",
+      "shipping": "taxable"
+    },
+    "SY": {
+      "name": "State Y",
+      "sourcing": "destination",
+      "rounding": "line",
+      "shipping": "taxable",
+      "categories": {
+        "clothing": {
+          "threshold": "110.00",
+          "threshold_mode": "full"
+        },
+        "grocery": {
+          "exempt_levels": [
+            "state"
+          ]
+        }
+      },
+      "filing": {
+        "frequency": "monthly",
+        "due_day": 20
+      }
+    },
+    "SZ": {
+      "name": "State Z",
+      "sourcing": "destination",
+      "rounding": "invoice",
+      "shipping": "taxable"
+    }
+  },
+  "seller": {
+    "name": "Test Seller (fictional)",
+    "origin": "00200-0100",
+    "registrations": {
+      "SX": "2020-01-01",
+      "SY": "2020-01-01",
+      "SZ": "2020-01-01"
+    }
+  },
+  "customers": [
+    {
+      "id": "C1",
+      "name": "Customer 1"
+    },
+    {
+      "id": "C2",
+      "name": "Customer 2"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "K1",
+      "customer": "C2",
+      "state": "SY",
+      "reason": "resale",
+      "issued": "2024-01-01",
+      "expires": "2025-06-30"
+    }
+  ]
+}

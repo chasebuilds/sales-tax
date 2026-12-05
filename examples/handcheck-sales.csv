@@ -1,0 +1,11 @@
+invoice_id,date,customer,ship_to,ship_from,channel,claim_exempt,shipping,shipping_separate,kind,original_id,original_date,sku,category,qty,unit_price
+H1,2025-03-10,C1,00200-1000,,direct,no,,,sale,,,LAMP,general,2,19.99
+H1,2025-03-10,C1,00200-1000,,direct,no,,,sale,,,MUG,general,1,7.15
+H2,2025-03-11,C1,00100-0001,,direct,no,,,sale,,,PEN,general,1,0.10
+H2,2025-03-11,C1,00100-0001,,direct,no,,,sale,,,PEN,general,1,0.10
+H2,2025-03-11,C1,00100-0001,,direct,no,,,sale,,,PEN,general,1,0.10
+H3,2025-03-12,C1,00200-1000,,direct,no,,,sale,,,TEE,clothing,2,60.00
+H3,2025-03-12,C1,00200-1000,,direct,no,,,sale,,,COAT,clothing,1,120.00
+H3,2025-03-12,C1,00200-1000,,direct,no,,,sale,,,BREAD,grocery,1,20.00
+H4,2025-07-02,C2,00200-1000,,direct,yes,,,sale,,,LAMP,general,1,100.00
+H5,2025-03-20,C1,00200-1000,,direct,no,,,return,H1,2025-03-10,LAMP,general,1,19.99
