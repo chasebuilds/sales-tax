@@ -175,6 +175,11 @@ pytest -q
 
 Layout: `src/sales_tax/` (`calc.py` per-line engine, `nexus.py` tracker, `filing.py` calendar and worksheets, `certs.py`, `jurisdictions.py`, `loader.py`, `report.py` renderers, `html_report.py`, `demo.py` synthetic data, `cli.py`), `tests/`, `examples/`, `docs/`.
 
+## Related projects
+
+- [receipt-cat](https://github.com/chasebuilds/receipt-cat): bank and card transaction categorizer without an LLM
+- [ap-match](https://github.com/chasebuilds/ap-match): offline accounts-payable controls
+
 ## License
 
 MIT, copyright (c) 2026 chasebuilds. See `LICENSE`.
